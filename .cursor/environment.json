@@ -1,0 +1,14 @@
+{
+  "name": "auto-doc",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "npm run dev -w server"
+    },
+    {
+      "name": "web",
+      "command": "npm run dev -w web"
+    }
+  ]
+}
